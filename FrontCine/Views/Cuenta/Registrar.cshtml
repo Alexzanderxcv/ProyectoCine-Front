@@ -1,0 +1,44 @@
+﻿@model FrontCine.Models.Form.UsuarioRegisterForm
+
+@{
+    ViewData["Title"] = "Registro de Usuario";
+}
+
+<h2 class="text-center my-4">📝 Crear cuenta nueva</h2>
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+
+        <form asp-action="Registrar" method="post">
+            <div class="mb-3">
+                <label class="form-label">Nombre completo</label>
+                <input asp-for="NombreCompleto" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Correo electrónico</label>
+                <input asp-for="Correo" type="email" class="form-control" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Contraseña</label>
+                <input asp-for="Clave" type="password" class="form-control" required />
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100">✅ Registrarse</button>
+
+            <div class="text-center mt-3">
+                ¿Ya tienes una cuenta?
+                <a asp-controller="Cuenta" asp-action="IniciarSesion">Inicia sesión</a>
+            </div>
+        </form>
+    </div>
+</div>

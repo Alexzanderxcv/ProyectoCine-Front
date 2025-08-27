@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Panel de Administración";
+    var nombre = ViewBag.Nombre ?? "Administrador";
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold text-light">👨‍💼 Bienvenido, @nombre</h2>
+        <p class="text-secondary">Este es tu panel de administración</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+            <div class="card bg-dark text-white shadow h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">🎞️ Gestión de Películas</h5>
+                    <p class="card-text">Agrega, edita o elimina películas.</p>
+                    <a asp-controller="Peliculas" asp-action="AdminIndex" class="btn btn-outline-info">Ir</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card bg-dark text-white shadow h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📅 Funciones</h5>
+                    <p class="card-text">Administra horarios y salas disponibles.</p>
+                    <a asp-controller="Funcion" asp-action="AdminIndex" class="btn btn-outline-info">Ir</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="card bg-dark text-white shadow h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📈 Reportes</h5>
+                    <p class="card-text">Consulta estadísticas de ventas.</p>
+                    <a asp-controller="Reporte" asp-action="Index" class="btn btn-outline-info">Ver</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

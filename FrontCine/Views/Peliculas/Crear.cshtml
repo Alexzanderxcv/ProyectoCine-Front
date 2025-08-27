@@ -1,0 +1,70 @@
+﻿@model FrontCine.Models.Form.PeliculaInsertForm
+
+@{
+    ViewData["Title"] = "Registrar nueva película";
+}
+
+<h2 class="mb-4 text-center">🎬 Registrar Película</h2>
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <form asp-action="Crear" method="post" enctype="multipart/form-data" class="bg-dark p-4 rounded shadow-sm">
+            <div class="mb-3">
+                <label asp-for="Titulo" class="form-label">Título</label>
+                <input asp-for="Titulo" class="form-control" />
+                <span asp-validation-for="Titulo" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Descripcion" class="form-label">Descripción</label>
+                <textarea asp-for="Descripcion" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="DuracionMinutos" class="form-label">Duración (minutos)</label>
+                <input asp-for="DuracionMinutos" type="number" class="form-control" />
+                <span asp-validation-for="DuracionMinutos" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Genero" class="form-label">Género</label>
+                <input asp-for="Genero" class="form-control" />
+                <span asp-validation-for="Genero" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="ClasificacionEdad" class="form-label">Clasificación por Edad</label>
+                <input asp-for="ClasificacionEdad" class="form-control" />
+                <span asp-validation-for="ClasificacionEdad" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Imagen" class="form-label">Imagen (JPG, PNG)</label>
+                <input asp-for="Imagen" type="file" class="form-control" accept=".jpg,.jpeg,.png" />
+                <span asp-validation-for="Imagen" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Trailer" class="form-label">Tráiler (MP4)</label>
+                <input asp-for="Trailer" type="file" class="form-control" accept=".mp4" />
+                <span asp-validation-for="Trailer" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="Estado" class="form-label">Estado</label>
+                <select asp-for="Estado" class="form-select">
+                    <option value="true" selected>Activo</option>
+                    <option value="false">Inactivo</option>
+                </select>
+
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+            <div class="text-center">
+                <button type="submit" class="btn btn-success px-4">💾 Registrar</button>
+                <a asp-action="AdminIndex" class="btn btn-outline-light ms-2">↩️ Volver</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

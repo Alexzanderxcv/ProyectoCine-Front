@@ -1,0 +1,46 @@
+﻿@model FrontCine.Models.Response.CompraDetalleResponse
+
+@{
+    ViewData["Title"] = "Detalle de Compra";
+}
+
+<h2 class="text-center my-4">🧾 Detalle de Compra #@Model.IdCompra</h2>
+
+<div class="card mb-4 shadow-sm bg-dark text-white">
+    <div class="card-body">
+        <p><strong>👤 Cliente:</strong> @Model.Usuario</p>
+        <p><strong>🗓️ Fecha de Compra:</strong> @Model.FechaCompra.ToString("dd/MM/yyyy HH:mm")</p>
+        <p><strong>💰 Total Pagado:</strong> S/ @Model.Total</p>
+    </div>
+</div>
+
+
+
+<h4>🎬 Funciones Compradas:</h4>
+<table class="table table-striped table-hover">
+    <thead class="table-dark">
+        <tr>
+            <th>Pelicula</th>
+            <th>Sala</th>
+            <th>Fecha / Hora</th>
+            <th>Cantidad</th>
+            <th>Subtotal</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Detalles)
+        {
+            <tr>
+                <td class="text-white">@item.Titulo</td>
+                <td class="text-white">@item.NombreSala</td>
+                <td class="text-white">@item.FechaInicio.ToString("dd/MM/yyyy hh:mm tt")</td>
+                <td class="text-white">@item.Cantidad</td>
+                <td class="text-white">S/ @item.Subtotal</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div class="text-center mt-4">
+    <a asp-controller="Peliculas" asp-action="Index" class="btn btn-outline-primary">🎞️ Volver a la cartelera</a>
+</div>

@@ -1,0 +1,106 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - FrontCine</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <style>
+        body {
+            background-color: #0d1117;
+            color: white;
+        }
+
+        .navbar {
+            background-color: #1f2937;
+        }
+
+        .navbar-brand, .nav-link, .footer {
+            color: white !important;
+        }
+
+        .footer {
+            background-color: #1f2937;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        .btn-success {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+            .btn-success:hover {
+                transform: scale(1.05);
+                box-shadow: 0 0 10px rgba(72, 239, 131, 0.8);
+            }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    🎬 FrontCine
+                </a>
+                <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Home" asp-action="Index">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-controller="Peliculas" asp-action="Index">Cartelera</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Contacto</a>
+                        </li>
+
+                        @if (Context.Session.GetInt32("IdUsuario") != null)
+                        {
+                            var rol = Context.Session.GetString("Rol");
+
+                            if (rol == "Admin")
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-controller="Admin" asp-action="Dashboard">Dashboard</a>
+                                </li>
+                            }
+
+                            <li class="nav-item">
+                                <span class="nav-link text-info">Hola, @Context.Session.GetString("NombreUsuario")</span>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-danger" asp-controller="Cuenta" asp-action="CerrarSesion">Cerrar sesión</a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-primary" asp-controller="Cuenta" asp-action="IniciarSesion">Iniciar sesión</a>
+                            </li>
+                        }
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="container mt-4">
+        @RenderBody()
+    </main>
+
+    <footer class="footer mt-5 py-4 bg-dark text-white-50 text-center shadow-sm border-top border-secondary">
+        <div class="container">
+            <small>&copy; @DateTime.Now.Year - FrontCine | Todos los derechos reservados</small>
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

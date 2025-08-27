@@ -1,0 +1,44 @@
+﻿@model FrontCine.Models.Form.ConfirmarCompraForm
+
+@{
+    ViewData["Title"] = "Confirmar Compra";
+}
+
+<h2 class="text-center mb-4">🎟️ Confirmar Compra</h2>
+
+<div class="card col-md-6 offset-md-3 shadow-sm">
+    <div class="card-body bg-light">
+        <form method="post" asp-action="ConfirmarCompra">
+            <input type="hidden" asp-for="IdFuncion" />
+
+            <div class="mb-3">
+                <label class="form-label">Película</label>
+                <input type="text" class="form-control" asp-for="Titulo" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Sala</label>
+                <input type="text" class="form-control" asp-for="NombreSala" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Fecha y Hora</label>
+                <input type="text" class="form-control" value="@Model.FechaInicio.ToString("dd/MM/yyyy HH:mm")" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Precio Entrada (S/)</label>
+                <input type="text" class="form-control" asp-for="PrecioEntrada" readonly />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Cantidad</label>
+                <input type="number" class="form-control" asp-for="Cantidad" min="1" required />
+            </div>
+
+            <div class="text-end">
+                <button type="submit" class="btn btn-primary">✅ Confirmar compra</button>
+            </div>
+        </form>
+    </div>
+</div>

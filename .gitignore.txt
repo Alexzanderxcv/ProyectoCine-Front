@@ -1,0 +1,10 @@
+# Archivos de Visual Studio
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.pdb
+*.obj
+bin/
+obj/

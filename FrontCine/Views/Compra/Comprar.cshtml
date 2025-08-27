@@ -1,0 +1,39 @@
+﻿@model IEnumerable<FrontCine.Models.Response.FuncionDisponibleResponse>
+
+@{
+    ViewData["Title"] = "Funciones disponibles";
+}
+
+<h2 class="text-center my-4">📅 Funciones disponibles</h2>
+
+@if (!Model.Any())
+{
+    <div class="alert alert-warning text-center">
+        No hay funciones disponibles para esta película en este momento.
+    </div>
+}
+else
+{
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+        @foreach (var funcion in Model)
+        {
+            <div class="col">
+                <div class="card shadow-sm border-dark">
+                    <div class="card-body bg-dark text-white">
+                        <h5 class="card-title">@funcion.Titulo</h5>
+                        <p class="card-text"><strong>Sala:</strong> @funcion.NombreSala</p>
+                        <p class="card-text"><strong>Fecha:</strong> @funcion.FechaInicio.ToString("dd/MM/yyyy hh:mm tt")</p>
+                        <p class="card-text"><strong>Precio:</strong> S/ @funcion.PrecioEntrada</p>
+                        <div class="d-grid">
+                            <a class="btn btn-success" asp-controller="Compra" asp-action="Confirmar"
+                               asp-route-idFuncion="@funcion.IdFuncion"
+                               asp-route-precio="@funcion.PrecioEntrada">
+                                🎟️ Seleccionar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}

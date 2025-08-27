@@ -1,0 +1,40 @@
+﻿@model FrontCine.Models.Form.UsuarioLoginForm
+
+@{
+    ViewData["Title"] = "Iniciar Sesión";
+}
+
+<div class="row justify-content-center mt-5">
+    <div class="col-md-5">
+        <div class="card shadow-sm bg-dark text-white">
+            <div class="card-body">
+                <h4 class="text-center mb-4">🔐 Iniciar Sesión</h4>
+
+                @if (TempData["Error"] != null)
+                {
+                    <div class="alert alert-danger">@TempData["Error"]</div>
+                }
+
+                <form method="post" asp-action="IniciarSesion">
+                    <div class="mb-3">
+                        <label class="form-label">Correo electrónico</label>
+                        <input asp-for="Correo" class="form-control" type="email" required />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Contraseña</label>
+                        <input asp-for="Clave" class="form-control" type="password" required />
+                    </div>
+
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-primary">Entrar</button>
+                    </div>
+                </form>
+
+                <div class="mt-3 text-center">
+                    ¿No tienes cuenta? <a asp-controller="Cuenta" asp-action="Registrar">Regístrate aquí</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

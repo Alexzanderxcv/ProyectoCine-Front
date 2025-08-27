@@ -1,0 +1,753 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\cuentacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\cuentacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\funcioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\compracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\compracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\funcion\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\funcion\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\peliculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\peliculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\peliculaupdateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\peliculaupdateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\peliculas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\peliculas\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\peliculas\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\peliculas\\adminindex.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\peliculas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\peliculas\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\cuenta\\iniciarsesion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\cuenta\\iniciarsesion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\reporte\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\controllers\\reportecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\ventareporteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\ventareporteresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\funcion\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\funcion\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\funcion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\funcion\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\funcionupdateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\funcionupdateform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\salaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\salaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\insertfuncionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\insertfuncionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\funciondisponibleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\funciondisponibleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\peliculaporidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\peliculaporidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\pelicularesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\pelicularesponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\peliculainsertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\peliculainsertform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\peliculaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\peliculaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\usuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\usuarioresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\cuenta\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\cuenta\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\usuarioregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\usuarioregisterform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\compra\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\compra\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\compraidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\compraidresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\compradetalleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\compradetalleresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\detallecompraitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\detallecompraitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\usuariologinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\usuariologinform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\request\\insertcomprarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\request\\insertcomprarequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\compra\\confirmar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\compra\\confirmar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\confirmarcompraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\confirmarcompraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\compra\\comprar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\compra\\comprar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\response\\compraresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\response\\compraresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\models\\form\\compraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\models\\form\\compraform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|c:\\users\\melan\\downloads\\frontmvc\\frontcine\\frontcine\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F2763AB8-91E7-480B-A758-05669A73E0D6}|FrontCine\\FrontCine.csproj|solutionrelative:frontcine\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Index.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Peliculas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Index.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Peliculas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T01:53:49.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T01:57:49.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Program.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Program.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Program.cs",
+              "RelativeToolTip": "FrontCine\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T01:47:01.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T08:32:24.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CompraController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\CompraController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\CompraController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\CompraController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\CompraController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAIAAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T03:00:29.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FuncionController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\FuncionController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\FuncionController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\FuncionController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\FuncionController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwB8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T15:37:44.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CuentaController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\CuentaController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\CuentaController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\CuentaController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\CuentaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T05:44:49.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PeliculaUpdateForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaUpdateForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\PeliculaUpdateForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaUpdateForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\PeliculaUpdateForm.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwBYAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T14:21:57.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Funcion\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\AdminIndex.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Funcion\\AdminIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T15:39:11.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PeliculasController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\PeliculasController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\PeliculasController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\PeliculasController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\PeliculasController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T01:41:58.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Crear.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Peliculas\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Crear.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Peliculas\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T09:00:44.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Editar.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Peliculas\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\Editar.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Peliculas\\Editar.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAwwFgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T14:34:30.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T02:03:34.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IniciarSesion.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Cuenta\\IniciarSesion.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Cuenta\\IniciarSesion.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Cuenta\\IniciarSesion.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Cuenta\\IniciarSesion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T05:51:40.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AdminIndex.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\AdminIndex.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Peliculas\\AdminIndex.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Peliculas\\AdminIndex.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Peliculas\\AdminIndex.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T09:16:42.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAswCYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T08:35:26.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InsertFuncionForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\InsertFuncionForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\InsertFuncionForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\InsertFuncionForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\InsertFuncionForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T15:42:28.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SalaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\SalaResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\SalaResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\SalaResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\SalaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T15:46:53.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\Crear.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Funcion\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\Crear.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Funcion\\Crear.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBQAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T16:06:40.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FuncionUpdateForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\FuncionUpdateForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\FuncionUpdateForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\FuncionUpdateForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\FuncionUpdateForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:00:27.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "VentaReporteResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\VentaReporteResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\VentaReporteResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\VentaReporteResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\VentaReporteResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:26:53.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ReporteController.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\ReporteController.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Controllers\\ReporteController.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Controllers\\ReporteController.cs",
+              "RelativeToolTip": "FrontCine\\Controllers\\ReporteController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T17:27:12.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Reporte\\Index.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Reporte\\Index.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Reporte\\Index.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Reporte\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T17:27:59.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\Editar.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Funcion\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Funcion\\Editar.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Funcion\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T17:04:47.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UsuarioResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\UsuarioResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\UsuarioResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\UsuarioResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\UsuarioResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T05:49:47.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "PeliculaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\PeliculaResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\PeliculaResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\PeliculaResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\PeliculaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T01:29:32.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PeliculaPorIdResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\PeliculaPorIdResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\PeliculaPorIdResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\PeliculaPorIdResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\PeliculaPorIdResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T03:20:37.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FuncionDisponibleResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\FuncionDisponibleResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\FuncionDisponibleResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\FuncionDisponibleResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\FuncionDisponibleResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T03:03:24.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Compra\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Detalle.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Compra\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T06:27:26.973Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Comprar.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Comprar.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Compra\\Comprar.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Comprar.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Compra\\Comprar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T03:28:11.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PeliculaInsertForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaInsertForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\PeliculaInsertForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaInsertForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\PeliculaInsertForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T08:56:06.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Confirmar.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Confirmar.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Compra\\Confirmar.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Compra\\Confirmar.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Compra\\Confirmar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T05:29:00.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "InsertCompraRequest.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Request\\InsertCompraRequest.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Request\\InsertCompraRequest.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Request\\InsertCompraRequest.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Request\\InsertCompraRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T05:38:51.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PeliculaForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\PeliculaForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\PeliculaForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\PeliculaForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T01:38:56.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UsuarioRegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\UsuarioRegisterForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\UsuarioRegisterForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\UsuarioRegisterForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\UsuarioRegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T06:53:17.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Cuenta\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\Cuenta\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\Cuenta\\Registrar.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\Cuenta\\Registrar.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T06:59:05.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CompraDetalleResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraDetalleResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\CompraDetalleResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraDetalleResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\CompraDetalleResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T06:22:50.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DetalleCompraItemResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\DetalleCompraItemResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\DetalleCompraItemResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\DetalleCompraItemResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\DetalleCompraItemResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T06:23:43.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CompraIdResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraIdResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\CompraIdResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraIdResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\CompraIdResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T06:33:22.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UsuarioLoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\UsuarioLoginForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\UsuarioLoginForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\UsuarioLoginForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\UsuarioLoginForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T05:47:01.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ConfirmarCompraForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\ConfirmarCompraForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\ConfirmarCompraForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\ConfirmarCompraForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\ConfirmarCompraForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T05:10:17.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CompraResponse.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraResponse.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Response\\CompraResponse.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Response\\CompraResponse.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Response\\CompraResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T02:57:00.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CompraForm.cs",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\CompraForm.cs",
+              "RelativeDocumentMoniker": "FrontCine\\Models\\Form\\CompraForm.cs",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Models\\Form\\CompraForm.cs",
+              "RelativeToolTip": "FrontCine\\Models\\Form\\CompraForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T02:56:41.524Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T02:08:19.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FrontCine\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\melan\\Downloads\\FrontMvc\\FrontCine\\FrontCine\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FrontCine\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T02:08:21.007Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿@model IEnumerable<FrontCine.Models.Response.PeliculaResponse>
+
+@{
+    ViewData["Title"] = "Cartelera";
+}
+
+<h2 class="text-center my-4">🎬 Cartelera de Películas</h2>
+
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    @foreach (var pelicula in Model)
+    {
+        <div class="col">
+            <div class="card h-100 shadow-sm bg-dark text-white">
+                <div class="position-relative">
+                    <img src="~/img/@pelicula.ImagenUrl" class="card-img-top" alt="@pelicula.Titulo"
+                         style="height: 300px; object-fit: cover; cursor: pointer;"
+                         data-bs-toggle="modal" data-bs-target="#trailerModal@(pelicula.IdPelicula)" />
+                    <div class="position-absolute bottom-0 start-0 bg-dark bg-opacity-50 px-2 py-1 w-100 text-center">
+                        <strong>@pelicula.Titulo</strong>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="card-text text-muted">@pelicula.Genero • @pelicula.ClasificacionEdad • @pelicula.DuracionMinutos min</p>
+                    <p class="card-text">@pelicula.Descripcion</p>
+                </div>
+                <div class="card-footer text-center">
+                    <a class="btn btn-success px-4" asp-controller="Compra" asp-action="Comprar" asp-route-id="@pelicula.IdPelicula">🎟️ Comprar</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal para tráiler -->
+        <div class="modal fade" id="trailerModal@(pelicula.IdPelicula)" tabindex="-1" aria-labelledby="trailerLabel@(pelicula.IdPelicula)" aria-hidden="true">
+            <div class="modal-dialog modal-dialog-centered modal-lg">
+                <div class="modal-content bg-dark text-white">
+                    <div class="modal-header border-0">
+                        <h5 class="modal-title" id="trailerLabel@(pelicula.IdPelicula)">
+                            @pelicula.Titulo - Tráiler
+                        </h5>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                    </div>
+                    <div class="modal-body text-center">
+                        <video src="~/trailer/@pelicula.TrailerUrl" controls width="100%" style="max-height: 500px;"></video>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

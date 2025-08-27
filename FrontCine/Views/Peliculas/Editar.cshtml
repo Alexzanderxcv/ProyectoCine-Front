@@ -1,0 +1,96 @@
+﻿@model FrontCine.Models.Form.PeliculaUpdateForm
+
+@{
+    ViewData["Title"] = "Editar Película";
+}
+
+<h2 class="mb-4 text-center">🎬 Editar Película</h2>
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger">@TempData["Error"]</div>
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <form asp-action="Editar" method="post" enctype="multipart/form-data" class="bg-dark p-4 rounded shadow-sm">
+            <input type="hidden" asp-for="IdPelicula" />
+            <input type="hidden" asp-for="ImagenActual" />
+            <input type="hidden" asp-for="TrailerActual" />
+
+            <div class="mb-3">
+                <label asp-for="Titulo" class="form-label">Título</label>
+                <input asp-for="Titulo" class="form-control" />
+                <span asp-validation-for="Titulo" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Descripcion" class="form-label">Descripción</label>
+                <textarea asp-for="Descripcion" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="DuracionMinutos" class="form-label">Duración (minutos)</label>
+                <input asp-for="DuracionMinutos" type="number" class="form-control" />
+                <span asp-validation-for="DuracionMinutos" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Genero" class="form-label">Género</label>
+                <input asp-for="Genero" class="form-control" />
+                <span asp-validation-for="Genero" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="ClasificacionEdad" class="form-label">Clasificación por Edad</label>
+                <input asp-for="ClasificacionEdad" class="form-control" />
+                <span asp-validation-for="ClasificacionEdad" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label>Imagen actual:</label>
+                <div class="mb-2">
+                    <img src="~/img/@Model.ImagenActual" alt="Imagen actual" class="img-thumbnail" style="max-height: 200px;" />
+                </div>
+                <input asp-for="Imagen" type="file" class="form-control" />
+                <span asp-validation-for="Imagen" class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+                <label>Tráiler actual:</label>
+                <div class="mb-2">
+                    <video controls width="100%" style="max-height: 300px;">
+                        <source src="~/trailer/@Model.TrailerActual" type="video/mp4" />
+                        Tu navegador no soporta videos.
+                    </video>
+                </div>
+                <input asp-for="Trailer" type="file" class="form-control" />
+                <span asp-validation-for="Trailer" class="text-danger"></span>
+
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="Estado" class="form-label">Estado</label>
+                <select asp-for="Estado" class="form-select">
+                    <option value="true">Activo</option>
+                    <option value="false">Inactivo</option>
+                </select>
+                <span asp-validation-for="Estado" class="text-danger"></span>
+            </div>
+
+            <div class="text-center">
+                <button type="submit" class="btn btn-warning px-4">✏️ Guardar Cambios</button>
+                <a asp-action="AdminIndex" class="btn btn-outline-light ms-2">↩️ Volver</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/jquery-validation/dist/jquery.validate.min.js"></script>
+    <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js"></script>
+    <partial name="_ValidationScriptsPartial" />
+}

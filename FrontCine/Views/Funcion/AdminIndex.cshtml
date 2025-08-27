@@ -1,0 +1,92 @@
+﻿@model (IEnumerable<FrontCine.Models.Response.FuncionDisponibleResponse> funciones, int pagina, int totalPaginas)
+
+@{
+    ViewData["Title"] = "Funciones - Administración";
+}
+
+<h2 class="text-center mb-4">🎟️ Gestión de Funciones</h2>
+
+<div class="text-end mb-3">
+    <a class="btn btn-success" asp-action="Crear">➕ Nueva Función</a>
+</div>
+
+@if (TempData["Success"] != null && TempData["Success"].ToString().Contains("Función"))
+{
+    <div class="alert alert-success text-center">
+        @TempData["Success"]
+    </div>
+}
+
+@if (TempData["Error"] != null)
+{
+    <div class="alert alert-danger text-center">@TempData["Error"]</div>
+}
+
+<table class="table table-dark table-striped table-hover">
+    <thead class="table-light text-dark">
+        <tr>
+            <th>Título</th>
+            <th>Sala</th>
+            <th>Fecha / Hora</th>
+            <th>Precio</th>
+            <th>Estado</th>
+            <th style="width: 180px;">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var f in Model.funciones)
+        {
+            <tr>
+                <td>@f.Titulo</td>
+                <td>@f.NombreSala</td>
+                <td>@f.FechaInicio.ToString("dd/MM/yyyy hh:mm tt")</td>
+                <td>S/ @f.PrecioEntrada</td>
+                <td>
+                    @if (f.Estado)
+                    {
+                        <span class="badge bg-success">Activo</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-secondary">Inactivo</span>
+                    }
+                </td>
+                <td>
+                    <a class="btn btn-sm btn-outline-warning" asp-action="Editar" asp-route-id="@f.IdFuncion">✏️ Editar</a>
+                    <a class="btn btn-sm btn-outline-danger ms-1"
+                       asp-action="Eliminar" asp-route-id="@f.IdFuncion"
+                       onclick="return confirm('¿Estás seguro de eliminar esta función?')">
+                        🗑️ Eliminar
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- 🔁 Paginación -->
+@if (Model.totalPaginas > 1)
+{
+    <nav class="mt-4 d-flex justify-content-center">
+        <ul class="pagination">
+            <li class="page-item @(Model.pagina == 1 ? "disabled" : "")">
+                <a class="page-link" asp-action="AdminIndex" asp-route-pagina="@(Model.pagina - 1)">Anterior</a>
+            </li>
+
+            @for (int i = 1; i <= Model.totalPaginas; i++)
+            {
+                <li class="page-item @(Model.pagina == i ? "active" : "")">
+                    <a class="page-link" asp-action="AdminIndex" asp-route-pagina="@i">@i</a>
+                </li>
+            }
+
+            <li class="page-item @(Model.pagina == Model.totalPaginas ? "disabled" : "")">
+                <a class="page-link" asp-action="AdminIndex" asp-route-pagina="@(Model.pagina + 1)">Siguiente</a>
+            </li>
+        </ul>
+    </nav>
+}
+
+<div class="mt-4 text-center">
+    <a class="btn btn-outline-light" asp-controller="Admin" asp-action="Dashboard">⬅️ Volver al Dashboard</a>
+</div>
